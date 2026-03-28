@@ -1,0 +1,150 @@
+# 程式語言
+Python 10 n
+JavaScript 10 n
+TypeScript 10 n
+Java 10 n
+C# 10 n
+C++ 10 n
+Go 10 n
+Golang 10 n
+Rust 10 n
+PHP 10 n
+Ruby 10 n
+Kotlin 10 n
+Swift 10 n
+Scala 10 n
+R 5 n
+Dart 10 n
+Elixir 10 n
+Haskell 10 n
+
+# 前端框架
+React 10 n
+Vue 10 n
+Angular 10 n
+Svelte 10 n
+Next.js 10 n
+Nuxt.js 10 n
+Remix 10 n
+Gatsby 10 n
+
+# 後端框架
+FastAPI 10 n
+Django 10 n
+Flask 10 n
+Spring Boot 10 n
+Laravel 10 n
+Express 10 n
+NestJS 10 n
+Rails 10 n
+ASP.NET 10 n
+.NET 10 n
+Gin 10 n
+Echo 10 n
+
+# 行動端
+Flutter 10 n
+React Native 10 n
+SwiftUI 10 n
+Jetpack Compose 10 n
+
+# 資料庫
+PostgreSQL 10 n
+MySQL 10 n
+MongoDB 10 n
+Redis 10 n
+Elasticsearch 10 n
+SQLite 10 n
+MariaDB 10 n
+Oracle 10 n
+MSSQL 10 n
+DynamoDB 10 n
+Cassandra 10 n
+Neo4j 10 n
+
+# AI / ML 相關
+ChatGPT 10 n
+Prompt Engineering 10 n
+LLM 10 n
+RAG 10 n
+LangChain 10 n
+LlamaIndex 10 n
+AI Agent 10 n
+Copilot 10 n
+機器學習 10 n
+深度學習 10 n
+自然語言處理 10 n
+電腦視覺 10 n
+OpenAI 10 n
+Hugging Face 10 n
+TensorFlow 10 n
+PyTorch 10 n
+Keras 10 n
+Stable Diffusion 10 n
+Midjourney 10 n
+Fine-tuning 10 n
+向量資料庫 10 n
+Embedding 10 n
+Transformer 10 n
+BERT 10 n
+GPT 10 n
+
+# 雲端 / DevOps
+Docker 10 n
+Kubernetes 10 n
+AWS 10 n
+GCP 10 n
+Azure 10 n
+CI/CD 10 n
+DevOps 10 n
+Terraform 10 n
+Ansible 10 n
+Jenkins 10 n
+GitHub Actions 10 n
+GitLab CI 10 n
+ArgoCD 10 n
+Helm 10 n
+Prometheus 10 n
+Grafana 10 n
+ELK 10 n
+
+# API / 架構
+REST API 10 n
+GraphQL 10 n
+gRPC 10 n
+Microservices 10 n
+微服務 10 n
+Event-Driven 10 n
+Message Queue 10 n
+Kafka 10 n
+RabbitMQ 10 n
+WebSocket 10 n
+
+# 測試
+Unit Test 10 n
+Jest 10 n
+Pytest 10 n
+Selenium 10 n
+Playwright 10 n
+Cypress 10 n
+
+# 其他工具
+Git 10 n
+Linux 10 n
+Nginx 10 n
+Redis 10 n
+Celery 10 n
+Webpack 10 n
+Vite 10 n
+Figma 10 n
+Jira 10 n
+Confluence 10 n
+
+# WFH 相關關鍵字（用於 if_wfh 判斷）
+遠端工作 10 n
+遠距工作 10 n
+居家辦公 10 n
+WFH 10 n
+Work From Home 10 n
+混合辦公 10 n
+彈性辦公 10 n
